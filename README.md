@@ -1,13 +1,5 @@
 ![DANEER. На экране старого телевизора человек в маске с надписью KISS ME.](./daneer-kiss-me.webp)
 
-## `$ whoami`
+![spott](./spott-signal.svg)
 
-Я DANEER. Делаю веб-приложения на Python и JavaScript. Мне интересно, что можно собрать из камеры телефона, пары замеров на месте и ИИ.
-
-## `~/projects`
-
-**[EcoArch Assistant ↗](https://github.com/DANEER1337/EcoArch-Forma-AI)**
-
-Полевой журнал для архитекторов. Снимаешь двор или улицу, и ИИ подсказывает, куда присмотреться. Свои наблюдения добавляешь на месте, а потом сохраняешь фото и выводы в один PDF.
-
-`Python` · `FastAPI` · `JavaScript` · `SQLite`
+`dox`

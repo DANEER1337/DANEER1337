@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="112" viewBox="0 0 1040 112" role="img" aria-labelledby="title">
+  <title id="title">spott</title>
+  <defs>
+    <path id="signal" pathLength="1000" d="M352 57H430
+      C438 57 438 53 444 53S452 62 458 62S466 51 473 51S484 61 491 61S500 57 509 57H554
+      C562 57 564 49 570 49S578 69 584 69S592 38 598 38S606 83 612 83
+      S620 27 626 27S634 89 640 89S647 23 653 23S662 85 668 85
+      S677 30 683 30S691 77 697 77S705 40 711 40S720 69 726 69
+      S733 48 739 48S748 62 754 62S763 54 769 54S778 57 784 57H820
+      C827 57 830 49 836 49S844 68 850 68S859 43 865 43S873 65 879 65
+      S888 51 894 51S901 60 907 60S915 57 923 57H991"/>
+    <style>
+      .sweep { stroke-dasharray: 80 1000; stroke-dashoffset: -418; }
+      @keyframes trace {
+        0% { stroke-dashoffset: 80; }
+        100% { stroke-dashoffset: -1000; }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .sweep { animation: trace 5.8s linear 2; }
+      }
+    </style>
+  </defs>
+  <rect width="1040" height="112" fill="#100f13"/>
+  <path d="M15 24V13H27M1013 99h12V88" fill="none" stroke="#9c5352" stroke-width="1.5"/>
+
+  <!-- The five lowercase letters are drawn on the same clipped-corner grid. -->
+  <g fill="none" stroke-linejoin="bevel">
+    <path d="m39 44 13 13-13 13" stroke="#c27b83" stroke-width="5"/>
+    <g transform="translate(73 35)" stroke="#f2e5cf" stroke-width="5.6" stroke-linecap="square">
+      <path d="M23 10H8l-5 5v5l4 3h11l5 4v6l-5 4H2"/>
+      <path d="M36 48V10h17l5 5v16l-6 6H36"/>
+      <path d="M78 10h10l6 6v15l-6 6H77l-6-6V16z"/>
+      <path d="M112 1v30l5 6h9m-21-26h19"/>
+      <path d="M146 1v30l5 6h9m-21-26h19"/>
+    </g>
+    <path d="M246 73h17" stroke="#b799cb" stroke-width="4"/>
+  </g>
+
+  <g fill="none">
+    <path d="M345 32v49M998 32v49" stroke="#50414f" stroke-width="1"/>
+    <path d="M352 57h639" stroke="#4d414e" stroke-dasharray="1.5 7" stroke-width="1.2"/>
+    <path d="M378 86v4m41-4v4m41-4v4m41-4v4m41-4v4m41-4v4m41-4v4m41-4v4m41-4v4m41-4v4m41-4v4m41-4v4m41-4v4m41-4v4m41-4v4" stroke="#4b3747" stroke-width="1.4"/>
+    <use href="#signal" stroke="#9b809e" stroke-width="1.8"/>
+    <use href="#signal" class="sweep" stroke="#e2c6ec" stroke-width="2.7" stroke-linecap="round"/>
+  </g>
+</svg>
